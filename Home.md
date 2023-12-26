@@ -17,7 +17,7 @@ HTTP body
       "channels": 3,
       "data": "/9j/4AAQSkZJRgABAQEASABIAAD/4gxYSUNDX1BST0ZJT...",
       "depthType": "uint8_t"
-    }
+    },
     {
       "width": 200,
       "height": 200,
