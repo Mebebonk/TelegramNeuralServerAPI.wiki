@@ -7,7 +7,7 @@ HTTP body
 ```channels``` - image channels  
 ```data``` - base64 encoded image  
 ```depthType``` - uint8_t  
-```useCuda``` - optional true/false works if images >= 5  
+```useCuda``` - optional true/false **works if images >= 5**  
 ```unitTypes``` - available neural network types(FACE_DETECTOR, FITTER, AGE_ESTIMATOR, GENDER_ESTIMATOR, EMOTION_ESTIMATOR, MASK_ESTIMATOR, EYE_OPENNESS_ESTIMATOR, LIVENESS_ESTIMATOR, GLASSES_ESTIMATOR)(HUMAN_BODY_DETECTOR, POSE_ESTIMATOR)  
 ```json
 {
@@ -51,7 +51,7 @@ HTTP body
 ```channels``` - image channels  
 ```data``` - base64 encoded image  
 ```depthType``` - uint8_t  
-```useCuda``` - optional true/false  
+```useCuda``` - optional true/false **works if images >= 5**  
 ```json
 {
   "referenceImage": {
