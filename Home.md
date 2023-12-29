@@ -104,3 +104,27 @@ HTTP body
   }
 }
 ```
+
+## /body_reidentify
+```GET```  
+HTTP body  
+```firstImage``` - image object  
+```secondImage``` - image object  
+```json
+{
+  "firstImage": {
+      "width": 100,
+      "height": 100,
+      "channels": 3,
+      "data": "/9j/4AAQSkZJRgABAQEASABIAAD/4gxYSUNDX1BST0ZJT...",
+      "depthType": "uint8_t"
+  },
+  "secondImage": {
+      "width": 100,
+      "height": 100,
+      "channels": 3,
+      "data": "/9j/4AAQSkZJRgABAQEASABIAAD/4gxYSUNDX1BST0ZJT...",
+      "depthType": "uint8_t"
+  }
+}
+```
