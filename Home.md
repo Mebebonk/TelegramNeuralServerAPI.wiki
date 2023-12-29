@@ -13,7 +13,7 @@ bool
 array of strings(FACE_DETECTOR, FITTER, AGE_ESTIMATOR, GENDER_ESTIMATOR, EMOTION_ESTIMATOR, MASK_ESTIMATOR, EYE_OPENNESS_ESTIMATOR, LIVENESS_ESTIMATOR, GLASSES_ESTIMATOR)(HUMAN_BODY_DETECTOR, POSE_ESTIMATOR)  
 
 ## /infer
-```POST```
+```POST```  
 HTTP body  
 ```images``` - array of image objects  
 ```useCuda``` - optional true/false **works if images >= 5**  
@@ -82,8 +82,8 @@ HTTP body
 
 ## /recognize
 ```GET```  
-HTTP body
-```firstImage``` - image object
+HTTP body  
+```firstImage``` - image object  
 ```secondImage``` - image object  
 ```json
 {
@@ -100,6 +100,6 @@ HTTP body
       "channels": 3,
       "data": "/9j/4AAQSkZJRgABAQEASABIAAD/4gxYSUNDX1BST0ZJT...",
       "depthType": "uint8_t"
-  },
+  }
 }
 ```
