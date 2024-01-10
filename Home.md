@@ -82,7 +82,7 @@ HTTP body
 }
 ```
 
-## /recognize
+## /recognize - "deprecated"
 ```GET```  
 HTTP body  
 ```firstImage``` - image object  
